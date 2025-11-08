@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mario Run - Escape!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="hud">
+            <div class="score">Score: <span id="score">0</span></div>
+            <div class="lives">Lives: <span id="lives">3</span></div>
+            <div class="distance">Distance: <span id="distance">0</span>m</div>
+        </div>
+
+        <canvas id="gameCanvas"></canvas>
+
+        <div id="gameOver" class="game-over hidden">
+            <h1>Game Over!</h1>
+            <p>Final Score: <span id="finalScore">0</span></p>
+            <p>Distance: <span id="finalDistance">0</span>m</p>
+            <button id="restartBtn">Play Again</button>
+        </div>
+
+        <div id="startScreen" class="start-screen">
+            <h1>Mario Run: Escape!</h1>
+            <p>Use SPACE or UP ARROW to jump</p>
+            <p>Use LEFT/RIGHT ARROWS to move</p>
+            <p>Avoid the enemies!</p>
+            <button id="startBtn">Start Game</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
